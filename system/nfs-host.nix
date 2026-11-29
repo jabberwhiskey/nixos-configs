@@ -31,12 +31,12 @@
     supportedFilesystems = [ "nfs" ];
     kernelModules = [ "nfs" ];
   };
-  systemd.services.nfs-server = {
-    after = [ "remote-fs.target" ];
-    serviceConfig = {
-      RestartSec ="30s";
-      StartLimitIntervalSec=120;
-      Restart ="on-failure";
-    };
-  };
+#  systemd.services.nfs-server = {
+#    after = [ "remote-fs.target" ];
+#    serviceConfig = {
+#      RestartSec ="30s";
+#      StartLimitIntervalSec=120;
+#      Restart ="on-failure";
+#    };
+#  };
 }
