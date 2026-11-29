@@ -19,7 +19,7 @@
     ../system/tailscale.nix
     ../system/containers.nix
     ../system/plasma.nix
-    ../system/steam.nix
+#    ../system/steam.nix
   ];
   home-manager = {
     useGlobalPkgs = true;
