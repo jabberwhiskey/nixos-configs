@@ -8,6 +8,7 @@
 {
   imports = [
     ../system/basic.nix
+    ../system/steamvr.nix
     ../system/nfs-client.nix
     ../system/bt-off.nix
     ../system/systemd-tailscale.nix
@@ -84,7 +85,6 @@
 
   environment.systemPackages = with pkgs; [
     usbutils
-    wayvr
     bazecor
     pciutils
     g810-led
