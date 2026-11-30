@@ -22,6 +22,7 @@
         pkgs: with pkgs; [
           libXcursor
 	        mangohud
+          wayvr
           libXi
           libXinerama
           libXScrnSaver

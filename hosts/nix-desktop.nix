@@ -101,6 +101,9 @@
     pkgs.linuxKernel.packages.linux_zen.xone #linux zen xone driver
     pkgs.linuxKernel.packages.linux_zen.xpadneo
     ];
+  boot.extraModprobeConfig = ''
+    options cfg80211 ieee80211_regdom=DE
+  '';
 
   #boot.extraModulePackages = with config; [pkgs.linuxKernel.packages.linux_6_15.system76-io];
   hardware.xone.enable = true;
