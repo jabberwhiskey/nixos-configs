@@ -84,6 +84,7 @@
 
   environment.systemPackages = with pkgs; [
     usbutils
+    wayvr
     bazecor
     pciutils
     g810-led
