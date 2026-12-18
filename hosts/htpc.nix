@@ -77,6 +77,13 @@
     bluetooth.enable = true;
     xone.enable = true;
   };
+  hardware.bluetooth = {
+    input = {
+      General = {
+        ClasicBondedOnly = false;
+      };
+    };
+  };
   networking.hostName = "htpc";
   nixpkgs = {
     hostPlatform = "x86_64-linux";
