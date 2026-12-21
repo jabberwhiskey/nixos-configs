@@ -25,6 +25,9 @@
   networking.hostName = "nixos-server";
   networking.firewall.checkReversePath = "loose";
   services.tailscale.useRoutingFeatures = "both";
+  networking.resolvconf.enable = false;
+  services.resolved.enable = true;
+       
 
   environment.systemPackages = with pkgs; [
     mc
