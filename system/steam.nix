@@ -15,13 +15,14 @@
     extraCompatPackages = with pkgs; [
       steamtinkerlaunch
       proton-ge-bin
+      proton-cachyos-bin
     ];
     package = pkgs.steam.override {
       extraLibraries = pkgs: [ pkgs.libxcb ];
       extraPkgs =
         pkgs: with pkgs; [
           libXcursor
-	        mangohud
+	  mangohud
           wayvr
           libXi
           libXinerama
